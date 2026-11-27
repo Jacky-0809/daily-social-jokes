@@ -1,0 +1,539 @@
+{
+  "date": "2026-11-27",
+  "fetched_at": "2026-11-27T13:16:07.654980+00:00",
+  "platforms": {
+    "x": [
+      {
+        "rank": 1,
+        "title": "#Mステ",
+        "description": "",
+        "query": "%23M%E3%82%B9%E3%83%86",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=%23M%E3%82%B9%E3%83%86",
+        "platform": "x"
+      },
+      {
+        "rank": 2,
+        "title": "マリニン",
+        "description": "",
+        "query": "%E3%83%9E%E3%83%AA%E3%83%8B%E3%83%B3",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=%E3%83%9E%E3%83%AA%E3%83%8B%E3%83%B3",
+        "platform": "x"
+      },
+      {
+        "rank": 3,
+        "title": "#ハマダ歌謡祭",
+        "description": "",
+        "query": "%23%E3%83%8F%E3%83%9E%E3%83%80%E6%AD%8C%E8%AC%A1%E7%A5%AD",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=%23%E3%83%8F%E3%83%9E%E3%83%80%E6%AD%8C%E8%AC%A1%E7%A5%AD",
+        "platform": "x"
+      },
+      {
+        "rank": 4,
+        "title": "Dear WOMAN",
+        "description": "",
+        "query": "Dear%20WOMAN",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=Dear%20WOMAN",
+        "platform": "x"
+      },
+      {
+        "rank": 5,
+        "title": "#超最強とき宣",
+        "description": "",
+        "query": "%23%E8%B6%85%E6%9C%80%E5%BC%B7%E3%81%A8%E3%81%8D%E5%AE%A3",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=%23%E8%B6%85%E6%9C%80%E5%BC%B7%E3%81%A8%E3%81%8D%E5%AE%A3",
+        "platform": "x"
+      },
+      {
+        "rank": 6,
+        "title": "#INIのAJITOラボ",
+        "description": "",
+        "query": "%23INI%E3%81%AEAJITO%E3%83%A9%E3%83%9C",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=%23INI%E3%81%AEAJITO%E3%83%A9%E3%83%9C",
+        "platform": "x"
+      },
+      {
+        "rank": 7,
+        "title": "CAPTAIN ROHIT SHARMA RETURNS",
+        "description": "",
+        "query": "CAPTAIN%20ROHIT%20SHARMA%20RETURNS",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=CAPTAIN%20ROHIT%20SHARMA%20RETURNS",
+        "platform": "x"
+      },
+      {
+        "rank": 8,
+        "title": "#ドアドアクエスト",
+        "description": "",
+        "query": "%23%E3%83%89%E3%82%A2%E3%83%89%E3%82%A2%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=%23%E3%83%89%E3%82%A2%E3%83%89%E3%82%A2%E3%82%AF%E3%82%A8%E3%82%B9%E3%83%88",
+        "platform": "x"
+      },
+      {
+        "rank": 9,
+        "title": "ヘビロテ",
+        "description": "",
+        "query": "%E3%83%98%E3%83%93%E3%83%AD%E3%83%86",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=%E3%83%98%E3%83%93%E3%83%AD%E3%83%86",
+        "platform": "x"
+      },
+      {
+        "rank": 10,
+        "title": "MotoGP",
+        "description": "",
+        "query": "MotoGP",
+        "timestamp": "2026-11-27T12:36:43.511000+00:00",
+        "url": "https://twitter.com/search?q=MotoGP",
+        "platform": "x"
+      }
+    ],
+    "youtube": [
+      {
+        "rank": 1,
+        "title": "YouTube热门视频 1",
+        "description": "这是第 1 个热门视频的描述",
+        "author": "频道 1",
+        "views": "1000000",
+        "likes": "50000",
+        "url": "https://www.youtube.com/watch?v=video1",
+        "thumbnail": "https://i.ytimg.com/vi/video1/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 2,
+        "title": "YouTube热门视频 2",
+        "description": "这是第 2 个热门视频的描述",
+        "author": "频道 2",
+        "views": "900000",
+        "likes": "45000",
+        "url": "https://www.youtube.com/watch?v=video2",
+        "thumbnail": "https://i.ytimg.com/vi/video2/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 3,
+        "title": "YouTube热门视频 3",
+        "description": "这是第 3 个热门视频的描述",
+        "author": "频道 3",
+        "views": "800000",
+        "likes": "40000",
+        "url": "https://www.youtube.com/watch?v=video3",
+        "thumbnail": "https://i.ytimg.com/vi/video3/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 4,
+        "title": "YouTube热门视频 4",
+        "description": "这是第 4 个热门视频的描述",
+        "author": "频道 4",
+        "views": "700000",
+        "likes": "35000",
+        "url": "https://www.youtube.com/watch?v=video4",
+        "thumbnail": "https://i.ytimg.com/vi/video4/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 5,
+        "title": "YouTube热门视频 5",
+        "description": "这是第 5 个热门视频的描述",
+        "author": "频道 5",
+        "views": "600000",
+        "likes": "30000",
+        "url": "https://www.youtube.com/watch?v=video5",
+        "thumbnail": "https://i.ytimg.com/vi/video5/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 6,
+        "title": "YouTube热门视频 6",
+        "description": "这是第 6 个热门视频的描述",
+        "author": "频道 6",
+        "views": "500000",
+        "likes": "25000",
+        "url": "https://www.youtube.com/watch?v=video6",
+        "thumbnail": "https://i.ytimg.com/vi/video6/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 7,
+        "title": "YouTube热门视频 7",
+        "description": "这是第 7 个热门视频的描述",
+        "author": "频道 7",
+        "views": "400000",
+        "likes": "20000",
+        "url": "https://www.youtube.com/watch?v=video7",
+        "thumbnail": "https://i.ytimg.com/vi/video7/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 8,
+        "title": "YouTube热门视频 8",
+        "description": "这是第 8 个热门视频的描述",
+        "author": "频道 8",
+        "views": "300000",
+        "likes": "15000",
+        "url": "https://www.youtube.com/watch?v=video8",
+        "thumbnail": "https://i.ytimg.com/vi/video8/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 9,
+        "title": "YouTube热门视频 9",
+        "description": "这是第 9 个热门视频的描述",
+        "author": "频道 9",
+        "views": "200000",
+        "likes": "10000",
+        "url": "https://www.youtube.com/watch?v=video9",
+        "thumbnail": "https://i.ytimg.com/vi/video9/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 10,
+        "title": "YouTube热门视频 10",
+        "description": "这是第 10 个热门视频的描述",
+        "author": "频道 10",
+        "views": "100000",
+        "likes": "5000",
+        "url": "https://www.youtube.com/watch?v=video10",
+        "thumbnail": "https://i.ytimg.com/vi/video10/hqdefault.jpg",
+        "platform": "youtube"
+      }
+    ],
+    "xiaohongshu": [
+      {
+        "title": "unboxing新穿戴甲💅",
+        "description": "",
+        "author": "玉子烧",
+        "likes": 3174,
+        "comments": 0,
+        "note_id": "6a05c91d0000000035026153",
+        "url": "https://www.xiaohongshu.com/explore/6a05c91d0000000035026153",
+        "platform": "xiaohongshu",
+        "rank": 1
+      },
+      {
+        "title": "我 是你的最渣最花最佳男主角",
+        "description": "",
+        "author": "叁三",
+        "likes": 2642,
+        "comments": 0,
+        "note_id": "68b59fe2000000001d015dac",
+        "url": "https://www.xiaohongshu.com/explore/68b59fe2000000001d015dac",
+        "platform": "xiaohongshu",
+        "rank": 2
+      },
+      {
+        "title": "🇲🇴一年往返6次澳门总结的攻略（小吃篇🍧）",
+        "description": "",
+        "author": "小pink",
+        "likes": 1719,
+        "comments": 0,
+        "note_id": "6abe2dbc0000000014039f38",
+        "url": "https://www.xiaohongshu.com/explore/6abe2dbc0000000014039f38",
+        "platform": "xiaohongshu",
+        "rank": 3
+      },
+      {
+        "title": "🛍️vlog｜独居日记📔换夏日新美甲啦💅!",
+        "description": "",
+        "author": "鸭子在碎觉",
+        "likes": 1471,
+        "comments": 0,
+        "note_id": "69e5da8e000000001a028989",
+        "url": "https://www.xiaohongshu.com/explore/69e5da8e000000001a028989",
+        "platform": "xiaohongshu",
+        "rank": 4
+      },
+      {
+        "title": "我其实没有特别反对这一对…",
+        "description": "",
+        "author": "苏打水",
+        "likes": 1048,
+        "comments": 0,
+        "note_id": "69bfc7f3000000001b021eb6",
+        "url": "https://www.xiaohongshu.com/explore/69bfc7f3000000001b021eb6",
+        "platform": "xiaohongshu",
+        "rank": 5
+      },
+      {
+        "title": "定期晒小狗(ᐡ • ̫ •`ᐡ)",
+        "description": "",
+        "author": "瀬戸小吉",
+        "likes": 866,
+        "comments": 0,
+        "note_id": "6a316be2000000000e038401",
+        "url": "https://www.xiaohongshu.com/explore/6a316be2000000000e038401",
+        "platform": "xiaohongshu",
+        "rank": 6
+      },
+      {
+        "title": "超大应援棒！！！虞书欣 虞书欣小石榴 云初令",
+        "description": "",
+        "author": "鱼包",
+        "likes": 800,
+        "comments": 0,
+        "note_id": "698957ab000000000a02f7bd",
+        "url": "https://www.xiaohongshu.com/explore/698957ab000000000a02f7bd",
+        "platform": "xiaohongshu",
+        "rank": 7
+      },
+      {
+        "title": "沃尔玛(沃集鲜)测评之🍞面包们如何？",
+        "description": "",
+        "author": "🌰木子栗栗",
+        "likes": 485,
+        "comments": 0,
+        "note_id": "69c85154000000001a022510",
+        "url": "https://www.xiaohongshu.com/explore/69c85154000000001a022510",
+        "platform": "xiaohongshu",
+        "rank": 8
+      },
+      {
+        "title": "crush说别在厕所里化妆就行了",
+        "description": "",
+        "author": "陈点油",
+        "likes": 450,
+        "comments": 0,
+        "note_id": "6a0165f40000000007029021",
+        "url": "https://www.xiaohongshu.com/explore/6a0165f40000000007029021",
+        "platform": "xiaohongshu",
+        "rank": 9
+      },
+      {
+        "title": "NMIXX | 今日打歌服",
+        "description": "",
+        "author": "NMIXX 资源站",
+        "likes": 434,
+        "comments": 0,
+        "note_id": "67dfe0fa000000001d006653",
+        "url": "https://www.xiaohongshu.com/explore/67dfe0fa000000001d006653",
+        "platform": "xiaohongshu",
+        "rank": 10
+      }
+    ],
+    "douyin": [
+      {
+        "rank": 1,
+        "title": "2026广州车展开幕",
+        "description": "",
+        "sentence_id": "2767065",
+        "hot": 11438814,
+        "event_time": 1795746163,
+        "url": "https://www.douyin.com/hot/2767065",
+        "platform": "douyin"
+      },
+      {
+        "rank": 2,
+        "title": "驻日使馆提醒中国公民防范地震",
+        "description": "",
+        "sentence_id": "2767310",
+        "hot": 11080396,
+        "event_time": 1795754316,
+        "url": "https://www.douyin.com/hot/2767310",
+        "platform": "douyin"
+      },
+      {
+        "rank": 3,
+        "title": "养老托育两头难有了国家级解法",
+        "description": "",
+        "sentence_id": "2768413",
+        "hot": 11071279,
+        "event_time": 1795781763,
+        "url": "https://www.douyin.com/hot/2768413",
+        "platform": "douyin"
+      },
+      {
+        "rank": 4,
+        "title": "MotoGP八冠王马奎斯宣布退役",
+        "description": "",
+        "sentence_id": "2768429",
+        "hot": 11025945,
+        "event_time": 1795782760,
+        "url": "https://www.douyin.com/hot/2768429",
+        "platform": "douyin"
+      },
+      {
+        "rank": 5,
+        "title": "新质生产力大咖说AI季",
+        "description": "",
+        "sentence_id": "2768382",
+        "hot": 10385924,
+        "event_time": 1795779755,
+        "url": "https://www.douyin.com/hot/2768382",
+        "platform": "douyin"
+      },
+      {
+        "rank": 6,
+        "title": "今日起电视开机广告没了",
+        "description": "",
+        "sentence_id": "2767222",
+        "hot": 10382816,
+        "event_time": 1795750991,
+        "url": "https://www.douyin.com/hot/2767222",
+        "platform": "douyin"
+      },
+      {
+        "rank": 7,
+        "title": "冬日冷感忧郁穿搭",
+        "description": "",
+        "sentence_id": "2765401",
+        "hot": 9289479,
+        "event_time": 1795671840,
+        "url": "https://www.douyin.com/hot/2765401",
+        "platform": "douyin"
+      },
+      {
+        "rank": 8,
+        "title": "在济南过一个冒热气的周末",
+        "description": "",
+        "sentence_id": "2766415",
+        "hot": 9288106,
+        "event_time": 1795693349,
+        "url": "https://www.douyin.com/hot/2766415",
+        "platform": "douyin"
+      },
+      {
+        "rank": 9,
+        "title": "火旺动画定档",
+        "description": "",
+        "sentence_id": "2767379",
+        "hot": 9278142,
+        "event_time": 1795755893,
+        "url": "https://www.douyin.com/hot/2767379",
+        "platform": "douyin"
+      },
+      {
+        "rank": 10,
+        "title": "A股全线收红 创业板涨超11%",
+        "description": "",
+        "sentence_id": "2767251",
+        "hot": 9256382,
+        "event_time": 1795751661,
+        "url": "https://www.douyin.com/hot/2767251",
+        "platform": "douyin"
+      }
+    ],
+    "kuaishou": [
+      {
+        "title": "让伊春老林区焕发青春活力",
+        "description": "",
+        "author": "",
+        "hot": 0,
+        "photo_id": "3xzxaqxvs4q4hbc",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/27/15/BMjAyNjExMjcxNTUzMDlfMTA5NjYzNzQwMV8yMTcyMjUwNjc5NzNfMF8z_B1b07858b8bdf5e761af6402b1ac45770.jpg?tag=1-1795785366-unknown-0-zo9ghfcsiy-1dca8f784b521f6f&type=hot&clientCacheKey=3xzxaqxvs4q4hbc.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xzxaqxvs4q4hbc",
+        "platform": "kuaishou",
+        "rank": 1
+      },
+      {
+        "title": "A股涨疯了",
+        "description": "",
+        "author": "",
+        "hot": 11149000,
+        "photo_id": "3xr2d5qyxjgkhqa",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/27/15/BMjAyNjExMjcxNTIzMjhfODMwNzYxODYzXzIxNzIyMTkyODMwMF8wXzM=_Bece3c2ffed243e90084f0c47894ce1da.jpg?tag=1-1795785366-unknown-0-6sjsp4d01j-2080fde2e29c71dd&type=hot&clientCacheKey=3xr2d5qyxjgkhqa.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xr2d5qyxjgkhqa",
+        "platform": "kuaishou",
+        "rank": 2
+      },
+      {
+        "title": "日本欠中国的这笔债不能赖着不还",
+        "description": "",
+        "author": "",
+        "hot": 11144000,
+        "photo_id": "3xzhvfyu25pdcxu",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/26/16/BMjAyNjExMjYxNjU0MzdfMTgyNDY3NTgwNl8yMTcxMDUyOTM5NTZfMF8z_B8a53fde5cc865066a72c9f51acf48605.jpg?tag=1-1795785366-unknown-0-36oqxv49pr-27c75d94039b1628&clientCacheKey=3xzhvfyu25pdcxu.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xzhvfyu25pdcxu",
+        "platform": "kuaishou",
+        "rank": 3
+      },
+      {
+        "title": "为什么世界都在关注神舟二十四号",
+        "description": "",
+        "author": "",
+        "hot": 11141000,
+        "photo_id": "3xtthefig9c46d2",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/27/16/BMjAyNjExMjcxNjQ5MDVfMTE2NTcyMjM0N18yMTcyMzE0MjY2MDdfMF8z_B82d2690a5f3bfa86d2f440af271222ca.jpg?tag=1-1795785366-unknown-0-mzsgdwdbta-9ae87051a8dce3bb&type=hot&clientCacheKey=3xtthefig9c46d2.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xtthefig9c46d2",
+        "platform": "kuaishou",
+        "rank": 4
+      },
+      {
+        "title": "国外一男子搭讪失败砸断女子牙齿",
+        "description": "",
+        "author": "",
+        "hot": 11139000,
+        "photo_id": "3x8mnmw3sg5gr4c",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/27/19/BMjAyNjExMjcxOTU0MTVfNjA3NDk0NzY3XzIxNzI1ODE3MzE2OV8wXzM=_B4c05c81307ededc388bb631e41e59af6.jpg?tag=1-1795785366-unknown-0-hlozpua3uv-be3db727fceb6829&type=hot&clientCacheKey=3x8mnmw3sg5gr4c.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x8mnmw3sg5gr4c",
+        "platform": "kuaishou",
+        "rank": 5
+      },
+      {
+        "title": "高市早苗到处丢人现眼",
+        "description": "",
+        "author": "",
+        "hot": 10932000,
+        "photo_id": "3xaz92r2usddkw9",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/25/11/BMjAyNjExMjUxMTAzMjlfMTk1Mjk0MDc1NV8yMTY5NTE1MjA1OTVfMF8z_Bb14b48fd7884b272dea6361db814ee86.jpg?tag=1-1795785366-unknown-0-fi00pek2nw-52dd62abb668518c&type=hot&clientCacheKey=3xaz92r2usddkw9.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xaz92r2usddkw9",
+        "platform": "kuaishou",
+        "rank": 6
+      },
+      {
+        "title": "烂奇迹也能很绚烂",
+        "description": "",
+        "author": "",
+        "hot": 10823000,
+        "photo_id": "3x23eimzugy2vys",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/26/18/BMjAyNjExMjYxODU4MTZfMjA5NDE5OTcyNl8yMTcxMTk4MzE2NDVfMV8z_B07b1c5f6cfdfd869ec1bb234e30d8ca7.jpg?tag=1-1795785366-unknown-0-fy3vbowhqn-352295d4605d3bc7&type=hot&clientCacheKey=3x23eimzugy2vys.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x23eimzugy2vys",
+        "platform": "kuaishou",
+        "rank": 7
+      },
+      {
+        "title": "山西朔州市山阴县发生3.0级地震",
+        "description": "",
+        "author": "",
+        "hot": 10714000,
+        "photo_id": "3xyiuzsb64b7fa2",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/27/19/BMjAyNjExMjcxOTUxMjNfMjgzMjc3OTg0OV8yMTcyMzgxNzk1ODdfMF8z_Baf7894687c3dd484dcf7d28a805f4386.jpg?tag=1-1795785366-unknown-0-cdkeckooej-55b41478f4845d77&type=hot&clientCacheKey=3xyiuzsb64b7fa2.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xyiuzsb64b7fa2",
+        "platform": "kuaishou",
+        "rank": 8
+      },
+      {
+        "title": "92号汽油重返7元时代",
+        "description": "",
+        "author": "",
+        "hot": 10503000,
+        "photo_id": "3xq8ntdt8zpxq6a",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/25/22/BMjAyNjExMjUyMjAxMTVfNDYwNjcxMDg5MF8yMTY5OTc2NjQ0MzhfMV8z_B77f0b0b1974b796107a4e6ee14cecc3d.jpg?tag=1-1795785366-unknown-0-jyksx9mvgg-f0ac4904ccf4f90b&clientCacheKey=3xq8ntdt8zpxq6a.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xq8ntdt8zpxq6a",
+        "platform": "kuaishou",
+        "rank": 9
+      },
+      {
+        "title": "苹果煮水真能减肥",
+        "description": "",
+        "author": "",
+        "hot": 10298000,
+        "photo_id": "3xsv9na3hf44i26",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/27/16/BMjAyNjExMjcxNjU0NTZfMTg3NTM3NjYwMl8yMTcyMzIwODEyMjFfMF8z_B17c34f1dbd8b57df8a74f630bd757ba0.jpg?tag=1-1795785366-unknown-0-ypnio1e1ni-d04a524327b20ab0&clientCacheKey=3xsv9na3hf44i26.jpg&di=141ddf44&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xsv9na3hf44i26",
+        "platform": "kuaishou",
+        "rank": 10
+      }
+    ]
+  },
+  "_source_flags": {
+    "youtube": "mock"
+  }
+}
