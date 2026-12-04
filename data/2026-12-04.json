@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T13:49:32.232197+00:00",
+  "platforms": {
+    "x": [
+      {
+        "rank": 1,
+        "title": "#タイムレスマン",
+        "description": "",
+        "query": "%23%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AC%E3%82%B9%E3%83%9E%E3%83%B3",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=%23%E3%82%BF%E3%82%A4%E3%83%A0%E3%83%AC%E3%82%B9%E3%83%9E%E3%83%B3",
+        "platform": "x"
+      },
+      {
+        "rank": 2,
+        "title": "シザーハンズ",
+        "description": "",
+        "query": "%E3%82%B7%E3%82%B6%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BA",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=%E3%82%B7%E3%82%B6%E3%83%BC%E3%83%8F%E3%83%B3%E3%82%BA",
+        "platform": "x"
+      },
+      {
+        "rank": 3,
+        "title": "#Mステ",
+        "description": "",
+        "query": "%23M%E3%82%B9%E3%83%86",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=%23M%E3%82%B9%E3%83%86",
+        "platform": "x"
+      },
+      {
+        "rank": 4,
+        "title": "#LOST10",
+        "description": "",
+        "query": "%23LOST10",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=%23LOST10",
+        "platform": "x"
+      },
+      {
+        "rank": 5,
+        "title": "#一橋綾人3D",
+        "description": "",
+        "query": "%23%E4%B8%80%E6%A9%8B%E7%B6%BE%E4%BA%BA3D",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=%23%E4%B8%80%E6%A9%8B%E7%B6%BE%E4%BA%BA3D",
+        "platform": "x"
+      },
+      {
+        "rank": 6,
+        "title": "#原神予告番組",
+        "description": "",
+        "query": "%23%E5%8E%9F%E7%A5%9E%E4%BA%88%E5%91%8A%E7%95%AA%E7%B5%84",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=%23%E5%8E%9F%E7%A5%9E%E4%BA%88%E5%91%8A%E7%95%AA%E7%B5%84",
+        "platform": "x"
+      },
+      {
+        "rank": 7,
+        "title": "PERTHSANTA PINK HOLIDAY LIVE",
+        "description": "",
+        "query": "PERTHSANTA%20PINK%20HOLIDAY%20LIVE",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=PERTHSANTA%20PINK%20HOLIDAY%20LIVE",
+        "platform": "x"
+      },
+      {
+        "rank": 8,
+        "title": "FORCEBOOK LAG EP6",
+        "description": "",
+        "query": "FORCEBOOK%20LAG%20EP6",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=FORCEBOOK%20LAG%20EP6",
+        "platform": "x"
+      },
+      {
+        "rank": 9,
+        "title": "原神カフェ",
+        "description": "",
+        "query": "%E5%8E%9F%E7%A5%9E%E3%82%AB%E3%83%95%E3%82%A7",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=%E5%8E%9F%E7%A5%9E%E3%82%AB%E3%83%95%E3%82%A7",
+        "platform": "x"
+      },
+      {
+        "rank": 10,
+        "title": "パイモン",
+        "description": "",
+        "query": "%E3%83%91%E3%82%A4%E3%83%A2%E3%83%B3",
+        "timestamp": "2026-12-04T13:28:26.999000+00:00",
+        "url": "https://twitter.com/search?q=%E3%83%91%E3%82%A4%E3%83%A2%E3%83%B3",
+        "platform": "x"
+      }
+    ],
+    "youtube": [
+      {
+        "rank": 1,
+        "title": "YouTube热门视频 1",
+        "description": "这是第 1 个热门视频的描述",
+        "author": "频道 1",
+        "views": "1000000",
+        "likes": "50000",
+        "url": "https://www.youtube.com/watch?v=video1",
+        "thumbnail": "https://i.ytimg.com/vi/video1/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 2,
+        "title": "YouTube热门视频 2",
+        "description": "这是第 2 个热门视频的描述",
+        "author": "频道 2",
+        "views": "900000",
+        "likes": "45000",
+        "url": "https://www.youtube.com/watch?v=video2",
+        "thumbnail": "https://i.ytimg.com/vi/video2/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 3,
+        "title": "YouTube热门视频 3",
+        "description": "这是第 3 个热门视频的描述",
+        "author": "频道 3",
+        "views": "800000",
+        "likes": "40000",
+        "url": "https://www.youtube.com/watch?v=video3",
+        "thumbnail": "https://i.ytimg.com/vi/video3/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 4,
+        "title": "YouTube热门视频 4",
+        "description": "这是第 4 个热门视频的描述",
+        "author": "频道 4",
+        "views": "700000",
+        "likes": "35000",
+        "url": "https://www.youtube.com/watch?v=video4",
+        "thumbnail": "https://i.ytimg.com/vi/video4/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 5,
+        "title": "YouTube热门视频 5",
+        "description": "这是第 5 个热门视频的描述",
+        "author": "频道 5",
+        "views": "600000",
+        "likes": "30000",
+        "url": "https://www.youtube.com/watch?v=video5",
+        "thumbnail": "https://i.ytimg.com/vi/video5/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 6,
+        "title": "YouTube热门视频 6",
+        "description": "这是第 6 个热门视频的描述",
+        "author": "频道 6",
+        "views": "500000",
+        "likes": "25000",
+        "url": "https://www.youtube.com/watch?v=video6",
+        "thumbnail": "https://i.ytimg.com/vi/video6/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 7,
+        "title": "YouTube热门视频 7",
+        "description": "这是第 7 个热门视频的描述",
+        "author": "频道 7",
+        "views": "400000",
+        "likes": "20000",
+        "url": "https://www.youtube.com/watch?v=video7",
+        "thumbnail": "https://i.ytimg.com/vi/video7/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 8,
+        "title": "YouTube热门视频 8",
+        "description": "这是第 8 个热门视频的描述",
+        "author": "频道 8",
+        "views": "300000",
+        "likes": "15000",
+        "url": "https://www.youtube.com/watch?v=video8",
+        "thumbnail": "https://i.ytimg.com/vi/video8/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 9,
+        "title": "YouTube热门视频 9",
+        "description": "这是第 9 个热门视频的描述",
+        "author": "频道 9",
+        "views": "200000",
+        "likes": "10000",
+        "url": "https://www.youtube.com/watch?v=video9",
+        "thumbnail": "https://i.ytimg.com/vi/video9/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 10,
+        "title": "YouTube热门视频 10",
+        "description": "这是第 10 个热门视频的描述",
+        "author": "频道 10",
+        "views": "100000",
+        "likes": "5000",
+        "url": "https://www.youtube.com/watch?v=video10",
+        "thumbnail": "https://i.ytimg.com/vi/video10/hqdefault.jpg",
+        "platform": "youtube"
+      }
+    ],
+    "xiaohongshu": [
+      {
+        "title": "34歲，正是甜美的時候，生日快樂🎂",
+        "description": "",
+        "author": "王开花🌺",
+        "likes": 1908,
+        "comments": 0,
+        "note_id": "6a073cc4000000003701f369",
+        "url": "https://www.xiaohongshu.com/explore/6a073cc4000000003701f369",
+        "platform": "xiaohongshu",
+        "rank": 1
+      },
+      {
+        "title": "肉香、蛋香、椒香，一碗搞定农家一碗香",
+        "description": "",
+        "author": "林大厨有好料",
+        "likes": 1759,
+        "comments": 0,
+        "note_id": "6916f8710000000007034ad0",
+        "url": "https://www.xiaohongshu.com/explore/6916f8710000000007034ad0",
+        "platform": "xiaohongshu",
+        "rank": 2
+      },
+      {
+        "title": "🧺翻包记｜Muji超火的收纳包全家桶！",
+        "description": "",
+        "author": "嘻嘻芭乐",
+        "likes": 1603,
+        "comments": 0,
+        "note_id": "6a2c08f4000000002103d36d",
+        "url": "https://www.xiaohongshu.com/explore/6a2c08f4000000002103d36d",
+        "platform": "xiaohongshu",
+        "rank": 3
+      },
+      {
+        "title": "短发完美融入秋冬 ",
+        "description": "",
+        "author": "北京发型师松岩 | 减龄设计呈姿",
+        "likes": 1129,
+        "comments": 0,
+        "note_id": "6ae876ef00000000360282e0",
+        "url": "https://www.xiaohongshu.com/explore/6ae876ef00000000360282e0",
+        "platform": "xiaohongshu",
+        "rank": 4
+      },
+      {
+        "title": "所有人，感受长条老师的舞蹈🧎🏻‍♀️‍➡️",
+        "description": "",
+        "author": "今天沉肩了吗",
+        "likes": 1025,
+        "comments": 0,
+        "note_id": "6a127da500000000350248e5",
+        "url": "https://www.xiaohongshu.com/explore/6a127da500000000350248e5",
+        "platform": "xiaohongshu",
+        "rank": 5
+      },
+      {
+        "title": "网友力荐的山姆必吃榜！！",
+        "description": "",
+        "author": "大聪明徐喔喔",
+        "likes": 726,
+        "comments": 0,
+        "note_id": "69fd7b38000000003501de93",
+        "url": "https://www.xiaohongshu.com/explore/69fd7b38000000003501de93",
+        "platform": "xiaohongshu",
+        "rank": 6
+      },
+      {
+        "title": "红烧牛骨髓太香了、、",
+        "description": "",
+        "author": "球球爱美食",
+        "likes": 627,
+        "comments": 0,
+        "note_id": "6af2df34000000001b01d62a",
+        "url": "https://www.xiaohongshu.com/explore/6af2df34000000001b01d62a",
+        "platform": "xiaohongshu",
+        "rank": 7
+      },
+      {
+        "title": "南宁新的！！新的！！好好拍！！",
+        "description": "",
+        "author": "刘较瘦📸",
+        "likes": 620,
+        "comments": 0,
+        "note_id": "6a2b92e0000000001603c750",
+        "url": "https://www.xiaohongshu.com/explore/6a2b92e0000000001603c750",
+        "platform": "xiaohongshu",
+        "rank": 8
+      },
+      {
+        "title": "亚庇饭饭好吃榜- KK Garden-4.5/5-夯",
+        "description": "",
+        "author": "冻黑梨",
+        "likes": 486,
+        "comments": 0,
+        "note_id": "6947d50e000000000d03bfb7",
+        "url": "https://www.xiaohongshu.com/explore/6947d50e000000000d03bfb7",
+        "platform": "xiaohongshu",
+        "rank": 9
+      },
+      {
+        "title": "【绝美发色合集】黄黑皮秒变冷白皮！",
+        "description": "",
+        "author": "阿盛在南宁",
+        "likes": 476,
+        "comments": 0,
+        "note_id": "68d76455000000001203f3cd",
+        "url": "https://www.xiaohongshu.com/explore/68d76455000000001203f3cd",
+        "platform": "xiaohongshu",
+        "rank": 10
+      }
+    ],
+    "douyin": [
+      {
+        "rank": 1,
+        "title": "美国11月非农就业报告今晚公布",
+        "description": "",
+        "sentence_id": "2780547",
+        "hot": 11242819,
+        "event_time": 1796371398,
+        "url": "https://www.douyin.com/hot/2780547",
+        "platform": "douyin"
+      },
+      {
+        "rank": 2,
+        "title": "CBA广东vs深圳",
+        "description": "",
+        "sentence_id": "2781188",
+        "hot": 11110977,
+        "event_time": 1796381839,
+        "url": "https://www.douyin.com/hot/2781188",
+        "platform": "douyin"
+      },
+      {
+        "rank": 3,
+        "title": "勇毅前行开新局",
+        "description": "",
+        "sentence_id": "2781325",
+        "hot": 11100926,
+        "event_time": 1796385517,
+        "url": "https://www.douyin.com/hot/2781325",
+        "platform": "douyin"
+      },
+      {
+        "rank": 4,
+        "title": "金铲铲棱彩音乐盛典阵容攻略",
+        "description": "",
+        "sentence_id": "2780041",
+        "hot": 11076179,
+        "event_time": 1796361998,
+        "url": "https://www.douyin.com/hot/2780041",
+        "platform": "douyin"
+      },
+      {
+        "rank": 5,
+        "title": "特斯拉FSD面向中国大陆开放",
+        "description": "",
+        "sentence_id": "2781419",
+        "hot": 10212046,
+        "event_time": 1796387862,
+        "url": "https://www.douyin.com/hot/2781419",
+        "platform": "douyin"
+      },
+      {
+        "rank": 6,
+        "title": "星布谷地正式上线",
+        "description": "",
+        "sentence_id": "2779835",
+        "hot": 10209395,
+        "event_time": 1796356089,
+        "url": "https://www.douyin.com/hot/2779835",
+        "platform": "douyin"
+      },
+      {
+        "rank": 7,
+        "title": "当我2026年还坚持古早审美",
+        "description": "",
+        "sentence_id": "2780645",
+        "hot": 9041671,
+        "event_time": 1796372325,
+        "url": "https://www.douyin.com/hot/2780645",
+        "platform": "douyin"
+      },
+      {
+        "rank": 8,
+        "title": "克莱升至NBA历史三分榜第三",
+        "description": "",
+        "sentence_id": "2779576",
+        "hot": 9027836,
+        "event_time": 1796351270,
+        "url": "https://www.douyin.com/hot/2779576",
+        "platform": "douyin"
+      },
+      {
+        "rank": 9,
+        "title": "紫荆花盛开乐器合奏挑战",
+        "description": "",
+        "sentence_id": "2779974",
+        "hot": 8986246,
+        "event_time": 1796360216,
+        "url": "https://www.douyin.com/hot/2779974",
+        "platform": "douyin"
+      },
+      {
+        "rank": 10,
+        "title": "阿尔山冬日不冻河奇景",
+        "description": "",
+        "sentence_id": "2779484",
+        "hot": 8972292,
+        "event_time": 1796349376,
+        "url": "https://www.douyin.com/hot/2779484",
+        "platform": "douyin"
+      }
+    ],
+    "kuaishou": [
+      {
+        "title": "总书记高度重视全面依法治国工作",
+        "description": "",
+        "author": "",
+        "hot": 0,
+        "photo_id": "3x74daee9ye2zys",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/04/15/BMjAyNjEyMDQxNTQxMzJfMTMxMjExOTkyNV8yMTgwODEyMTkwNzlfMF8z_B66a6c9c048489422723018e5db04e8d2.jpg?tag=1-1796392171-unknown-0-cx7xbvmyoj-b230785db3a274a0&clientCacheKey=3x74daee9ye2zys.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x74daee9ye2zys",
+        "platform": "kuaishou",
+        "rank": 1
+      },
+      {
+        "title": "小林制药毒保健品已致数百人死亡",
+        "description": "",
+        "author": "",
+        "hot": 11267000,
+        "photo_id": "3xcbj7repc6kqzk",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/04/21/BMjAyNjEyMDQyMTA0NDNfMTgwNTg1MDY4M18yMTgxMjEwMDY0MTVfMF8z_Bfcb912eede5739a51c5e8dd76f27b266.jpg?tag=1-1796392171-unknown-0-nvkmz2vdv4-f36d0d01bb7c8d09&type=hot&clientCacheKey=3xcbj7repc6kqzk.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xcbj7repc6kqzk",
+        "platform": "kuaishou",
+        "rank": 2
+      },
+      {
+        "title": "俄罗斯核中心事故致5人死亡",
+        "description": "",
+        "author": "",
+        "hot": 11262000,
+        "photo_id": "3xnuvhi42fb3ms9",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/04/17/BMjAyNjEyMDQxNzM1MjBfOTMxODU1NzUxXzIxODA5MTY4NTk1OV8wXzM=_B3dba6db316c38861334c9cb0d526c249.jpg?tag=1-1796392171-unknown-0-3ckpqlkztd-84c6a2e1e5894367&type=hot&clientCacheKey=3xnuvhi42fb3ms9.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xnuvhi42fb3ms9",
+        "platform": "kuaishou",
+        "rank": 3
+      },
+      {
+        "title": "全球首艘6风帆滚装船交付",
+        "description": "",
+        "author": "",
+        "hot": 11260000,
+        "photo_id": "3xr6zifpjs8bm4s",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/04/17/BMjAyNjEyMDQxNzM2NTVfOTE3NzkyMjA2XzIxODA5MTgzODAxMl8wXzM=_Ba301f53f7d474e4218e0d143c4d2bf08.jpg?tag=1-1796392171-unknown-0-kbaiutjqqe-656057f3749092a3&type=hot&clientCacheKey=3xr6zifpjs8bm4s.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xr6zifpjs8bm4s",
+        "platform": "kuaishou",
+        "rank": 4
+      },
+      {
+        "title": "鞠婧祎新自拍美得太权威",
+        "description": "",
+        "author": "",
+        "hot": 11258000,
+        "photo_id": "3x4z9xbz2nj6a34",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/04/19/BMjAyNjEyMDQxOTM5NDhfMjMyOTA2MTY3OV8yMTgwOTE0MzA1MzNfMF8z_B5ffd1011295a51ce6f5bc6d8552b93e1.jpg?tag=1-1796392171-unknown-0-hmgvyhsz61-ec991e4d99d7aac5&type=hot&clientCacheKey=3x4z9xbz2nj6a34.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x4z9xbz2nj6a34",
+        "platform": "kuaishou",
+        "rank": 5
+      },
+      {
+        "title": "薛之谦绿色狐狸造型",
+        "description": "",
+        "author": "",
+        "hot": 11258000,
+        "photo_id": "3xhuew88zh68dne",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/03/12/BMjAyNjEyMDMxMjEyNDdfMTU3MTgyMTAxXzIxNzk1NzkyNDc2OF8xXzM=_Bf19c53d0e0a5beaf98d15f4f43c9934c.jpg?tag=1-1796392171-unknown-0-znohextgpw-828aab3afa5fdabb&clientCacheKey=3xhuew88zh68dne.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xhuew88zh68dne",
+        "platform": "kuaishou",
+        "rank": 6
+      },
+      {
+        "title": "邓超带着搞笑的新梗来了",
+        "description": "",
+        "author": "",
+        "hot": 11257000,
+        "photo_id": "3x49vmmne8yh936",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/04/19/BMjAyNjEyMDQxOTM1MThfNzExMDY1ODUxXzIxODEwNzU0ODE3M18wXzM=_Bc21c46a96573cb876a7ee7f2e2e4c107.jpg?tag=1-1796392171-unknown-0-qz24o8kjsj-86bc0370d262702e&clientCacheKey=3x49vmmne8yh936.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x49vmmne8yh936",
+        "platform": "kuaishou",
+        "rank": 7
+      },
+      {
+        "title": "歼35A现场表演隐身消失",
+        "description": "",
+        "author": "",
+        "hot": 11257000,
+        "photo_id": "3xhf9dzkvaunajk",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/04/20/BMjAyNjEyMDQyMDQzNDVfMTUzMjU5NTcyOF8yMTgxMTc3MDExOTFfMF8z_B8b48e9c985fed5aa145d91e52c7b42ac.jpg?tag=1-1796392171-unknown-0-lpjliqyby4-63a7340d860b13ac&clientCacheKey=3xhf9dzkvaunajk.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xhf9dzkvaunajk",
+        "platform": "kuaishou",
+        "rank": 8
+      },
+      {
+        "title": "飞机特意绕岛飞行两圈让人泪目",
+        "description": "",
+        "author": "",
+        "hot": 11028000,
+        "photo_id": "3xvszpve3svx4kg",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/04/18/BMjAyNjEyMDQxODM4NDNfMTg5MDIxMDI2Ml8yMTgwOTkyMzE4MThfMF8z_B86b9781d5a24ce3914c64564e3137454.jpg?tag=1-1796392171-unknown-0-movrfmbtod-4d5399d05a527232&clientCacheKey=3xvszpve3svx4kg.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xvszpve3svx4kg",
+        "platform": "kuaishou",
+        "rank": 9
+      },
+      {
+        "title": "南方多地气温满30减20",
+        "description": "",
+        "author": "",
+        "hot": 10811000,
+        "photo_id": "3x7we5a2jmt9wzk",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/03/10/BMjAyNjEyMDMxMDE5MjlfOTE3NTQ3NDE0XzIxNzk0NzE5NTM3OF8wXzM=_B860ae12fbdf99494f70b7c2a146582dd.jpg?tag=1-1796392171-unknown-0-r2ostgiueo-39155139e947f3fd&clientCacheKey=3x7we5a2jmt9wzk.jpg&di=acb30fc8&bp=10004&kwai-not-alloc=35&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x7we5a2jmt9wzk",
+        "platform": "kuaishou",
+        "rank": 10
+      }
+    ]
+  },
+  "_source_flags": {
+    "youtube": "mock"
+  }
+}
