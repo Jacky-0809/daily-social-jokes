@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-11",
+  "fetched_at": "2026-12-11T20:16:11.306629+00:00",
+  "platforms": {
+    "x": [
+      {
+        "rank": 1,
+        "title": "#الاتحاد_الاهلي",
+        "description": "",
+        "query": "%23%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=%23%D8%A7%D9%84%D8%A7%D8%AA%D8%AD%D8%A7%D8%AF_%D8%A7%D9%84%D8%A7%D9%87%D9%84%D9%8A",
+        "platform": "x"
+      },
+      {
+        "rank": 2,
+        "title": "#الهلال_الخلود",
+        "description": "",
+        "query": "%23%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84_%D8%A7%D9%84%D8%AE%D9%84%D9%88%D8%AF",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=%23%D8%A7%D9%84%D9%87%D9%84%D8%A7%D9%84_%D8%A7%D9%84%D8%AE%D9%84%D9%88%D8%AF",
+        "platform": "x"
+      },
+      {
+        "rank": 3,
+        "title": "#Yinehaklıçıktı",
+        "description": "",
+        "query": "%23Yinehakl%C4%B1%C3%A7%C4%B1kt%C4%B1",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=%23Yinehakl%C4%B1%C3%A7%C4%B1kt%C4%B1",
+        "platform": "x"
+      },
+      {
+        "rank": 4,
+        "title": "Punch",
+        "description": "",
+        "query": "Punch",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=Punch",
+        "platform": "x"
+      },
+      {
+        "rank": 5,
+        "title": "انزاغي",
+        "description": "",
+        "query": "%D8%A7%D9%86%D8%B2%D8%A7%D8%BA%D9%8A",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=%D8%A7%D9%86%D8%B2%D8%A7%D8%BA%D9%8A",
+        "platform": "x"
+      },
+      {
+        "rank": 6,
+        "title": "ميندي",
+        "description": "",
+        "query": "%D9%85%D9%8A%D9%86%D8%AF%D9%8A",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=%D9%85%D9%8A%D9%86%D8%AF%D9%8A",
+        "platform": "x"
+      },
+      {
+        "rank": 7,
+        "title": "فارس عابدي",
+        "description": "",
+        "query": "%D9%81%D8%A7%D8%B1%D8%B3%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=%D9%81%D8%A7%D8%B1%D8%B3%20%D8%B9%D8%A7%D8%A8%D8%AF%D9%8A",
+        "platform": "x"
+      },
+      {
+        "rank": 8,
+        "title": "Astra",
+        "description": "",
+        "query": "Astra",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=Astra",
+        "platform": "x"
+      },
+      {
+        "rank": 9,
+        "title": "#ShopeePromoPuncak1212HariIni",
+        "description": "",
+        "query": "%23ShopeePromoPuncak1212HariIni",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=%23ShopeePromoPuncak1212HariIni",
+        "platform": "x"
+      },
+      {
+        "rank": 10,
+        "title": "MF DOOM",
+        "description": "",
+        "query": "MF%20DOOM",
+        "timestamp": "2026-12-11T19:38:22.798000+00:00",
+        "url": "https://twitter.com/search?q=MF%20DOOM",
+        "platform": "x"
+      }
+    ],
+    "youtube": [
+      {
+        "rank": 1,
+        "title": "YouTube热门视频 1",
+        "description": "这是第 1 个热门视频的描述",
+        "author": "频道 1",
+        "views": "1000000",
+        "likes": "50000",
+        "url": "https://www.youtube.com/watch?v=video1",
+        "thumbnail": "https://i.ytimg.com/vi/video1/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 2,
+        "title": "YouTube热门视频 2",
+        "description": "这是第 2 个热门视频的描述",
+        "author": "频道 2",
+        "views": "900000",
+        "likes": "45000",
+        "url": "https://www.youtube.com/watch?v=video2",
+        "thumbnail": "https://i.ytimg.com/vi/video2/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 3,
+        "title": "YouTube热门视频 3",
+        "description": "这是第 3 个热门视频的描述",
+        "author": "频道 3",
+        "views": "800000",
+        "likes": "40000",
+        "url": "https://www.youtube.com/watch?v=video3",
+        "thumbnail": "https://i.ytimg.com/vi/video3/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 4,
+        "title": "YouTube热门视频 4",
+        "description": "这是第 4 个热门视频的描述",
+        "author": "频道 4",
+        "views": "700000",
+        "likes": "35000",
+        "url": "https://www.youtube.com/watch?v=video4",
+        "thumbnail": "https://i.ytimg.com/vi/video4/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 5,
+        "title": "YouTube热门视频 5",
+        "description": "这是第 5 个热门视频的描述",
+        "author": "频道 5",
+        "views": "600000",
+        "likes": "30000",
+        "url": "https://www.youtube.com/watch?v=video5",
+        "thumbnail": "https://i.ytimg.com/vi/video5/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 6,
+        "title": "YouTube热门视频 6",
+        "description": "这是第 6 个热门视频的描述",
+        "author": "频道 6",
+        "views": "500000",
+        "likes": "25000",
+        "url": "https://www.youtube.com/watch?v=video6",
+        "thumbnail": "https://i.ytimg.com/vi/video6/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 7,
+        "title": "YouTube热门视频 7",
+        "description": "这是第 7 个热门视频的描述",
+        "author": "频道 7",
+        "views": "400000",
+        "likes": "20000",
+        "url": "https://www.youtube.com/watch?v=video7",
+        "thumbnail": "https://i.ytimg.com/vi/video7/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 8,
+        "title": "YouTube热门视频 8",
+        "description": "这是第 8 个热门视频的描述",
+        "author": "频道 8",
+        "views": "300000",
+        "likes": "15000",
+        "url": "https://www.youtube.com/watch?v=video8",
+        "thumbnail": "https://i.ytimg.com/vi/video8/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 9,
+        "title": "YouTube热门视频 9",
+        "description": "这是第 9 个热门视频的描述",
+        "author": "频道 9",
+        "views": "200000",
+        "likes": "10000",
+        "url": "https://www.youtube.com/watch?v=video9",
+        "thumbnail": "https://i.ytimg.com/vi/video9/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 10,
+        "title": "YouTube热门视频 10",
+        "description": "这是第 10 个热门视频的描述",
+        "author": "频道 10",
+        "views": "100000",
+        "likes": "5000",
+        "url": "https://www.youtube.com/watch?v=video10",
+        "thumbnail": "https://i.ytimg.com/vi/video10/hqdefault.jpg",
+        "platform": "youtube"
+      }
+    ],
+    "xiaohongshu": [
+      {
+        "title": "超上镜cos萌妹妆！新手cos妆教详细跟练版",
+        "description": "",
+        "author": "neiko叁三-妆造师（招生中",
+        "likes": 4763,
+        "comments": 0,
+        "note_id": "693d62dd000000001b0212ea",
+        "url": "https://www.xiaohongshu.com/explore/693d62dd000000001b0212ea",
+        "platform": "xiaohongshu",
+        "rank": 1
+      },
+      {
+        "title": "关晓彤你终于找到了自己的赛道！！",
+        "description": "",
+        "author": "福娃娃",
+        "likes": 4660,
+        "comments": 0,
+        "note_id": "6a1501b10000000006037627",
+        "url": "https://www.xiaohongshu.com/explore/6a1501b10000000006037627",
+        "platform": "xiaohongshu",
+        "rank": 2
+      },
+      {
+        "title": "六一舞蹈串烧推荐《青春舞蹈串烧》简单好学",
+        "description": "",
+        "author": "芷灵儿热门舞蹈教学",
+        "likes": 2635,
+        "comments": 0,
+        "note_id": "69fda573000000002301773f",
+        "url": "https://www.xiaohongshu.com/explore/69fda573000000002301773f",
+        "platform": "xiaohongshu",
+        "rank": 3
+      },
+      {
+        "title": "Gucci香水别乱买…这7支差别真的很大！！",
+        "description": "",
+        "author": "BAOBAO LABO｜暴暴",
+        "likes": 1320,
+        "comments": 0,
+        "note_id": "6a199391000000003601aba7",
+        "url": "https://www.xiaohongshu.com/explore/6a199391000000003601aba7",
+        "platform": "xiaohongshu",
+        "rank": 4
+      },
+      {
+        "title": "曼谷日记💖🇹🇭",
+        "description": "",
+        "author": "大耳朵-",
+        "likes": 1082,
+        "comments": 0,
+        "note_id": "69aacdc50000000022020556",
+        "url": "https://www.xiaohongshu.com/explore/69aacdc50000000022020556",
+        "platform": "xiaohongshu",
+        "rank": 5
+      },
+      {
+        "title": "鲜虾牛油果意面沙拉🥗清爽好吃❗️",
+        "description": "",
+        "author": "柚柚小食记",
+        "likes": 802,
+        "comments": 0,
+        "note_id": "69fd9f98000000001e00e3da",
+        "url": "https://www.xiaohongshu.com/explore/69fd9f98000000001e00e3da",
+        "platform": "xiaohongshu",
+        "rank": 6
+      },
+      {
+        "title": "2026丙午年48款早春裸色美甲🔥温柔又高级‼️",
+        "description": "",
+        "author": "一只婵宝",
+        "likes": 777,
+        "comments": 0,
+        "note_id": "69830a0a0000000028008ca4",
+        "url": "https://www.xiaohongshu.com/explore/69830a0a0000000028008ca4",
+        "platform": "xiaohongshu",
+        "rank": 7
+      },
+      {
+        "title": "贵阳美食求推荐 ",
+        "description": "",
+        "author": "攒一袋🌟🌟",
+        "likes": 756,
+        "comments": 0,
+        "note_id": "69cf7926000000001e00d403",
+        "url": "https://www.xiaohongshu.com/explore/69cf7926000000001e00d403",
+        "platform": "xiaohongshu",
+        "rank": 8
+      },
+      {
+        "title": "进烤箱前内心os 我是什么烘焙小天才…",
+        "description": "",
+        "author": "嘤嘤怪",
+        "likes": 688,
+        "comments": 0,
+        "note_id": "696d7e65000000002103eecc",
+        "url": "https://www.xiaohongshu.com/explore/696d7e65000000002103eecc",
+        "platform": "xiaohongshu",
+        "rank": 9
+      },
+      {
+        "title": "东山岛院人打卡路线｜周末《海屿追光》",
+        "description": "",
+        "author": "Silver～",
+        "likes": 608,
+        "comments": 0,
+        "note_id": "6973267d00000000220229fd",
+        "url": "https://www.xiaohongshu.com/explore/6973267d00000000220229fd",
+        "platform": "xiaohongshu",
+        "rank": 10
+      }
+    ],
+    "douyin": [
+      {
+        "rank": 1,
+        "title": "习近平将赴美出席G20峰会",
+        "description": "",
+        "sentence_id": "2797492",
+        "hot": 11462918,
+        "event_time": 1796972726,
+        "url": "https://www.douyin.com/hot/2797492",
+        "platform": "douyin"
+      },
+      {
+        "rank": 2,
+        "title": "第十六届中国航展",
+        "description": "",
+        "sentence_id": "2767863",
+        "hot": 11400858,
+        "event_time": 1795766255,
+        "url": "https://www.douyin.com/hot/2767863",
+        "platform": "douyin"
+      },
+      {
+        "rank": 3,
+        "title": "金砖国家治国理政研讨会举办",
+        "description": "",
+        "sentence_id": "2798738",
+        "hot": 11170627,
+        "event_time": 1796992404,
+        "url": "https://www.douyin.com/hot/2798738",
+        "platform": "douyin"
+      },
+      {
+        "rank": 4,
+        "title": "内塔尼亚胡下台意味着什么",
+        "description": "",
+        "sentence_id": "2796220",
+        "hot": 11162715,
+        "event_time": 1796948618,
+        "url": "https://www.douyin.com/hot/2796220",
+        "platform": "douyin"
+      },
+      {
+        "rank": 5,
+        "title": "DYG官宣钟意加入",
+        "description": "",
+        "sentence_id": "2797950",
+        "hot": 10557502,
+        "event_time": 1796978451,
+        "url": "https://www.douyin.com/hot/2797950",
+        "platform": "douyin"
+      },
+      {
+        "rank": 6,
+        "title": "AG战胜VIT晋级决赛",
+        "description": "",
+        "sentence_id": "2798027",
+        "hot": 10542051,
+        "event_time": 1796979465,
+        "url": "https://www.douyin.com/hot/2798027",
+        "platform": "douyin"
+      },
+      {
+        "rank": 7,
+        "title": "四六级作文预测",
+        "description": "",
+        "sentence_id": "2798484",
+        "hot": 9424964,
+        "event_time": 1796987335,
+        "url": "https://www.douyin.com/hot/2798484",
+        "platform": "douyin"
+      },
+      {
+        "rank": 8,
+        "title": "黄河石林的弯挡不住上进的心",
+        "description": "",
+        "sentence_id": "2796861",
+        "hot": 9419881,
+        "event_time": 1796960104,
+        "url": "https://www.douyin.com/hot/2796861",
+        "platform": "douyin"
+      },
+      {
+        "rank": 9,
+        "title": "AI续写炎帝在大千世界的故事",
+        "description": "",
+        "sentence_id": "2796616",
+        "hot": 9321738,
+        "event_time": 1796956154,
+        "url": "https://www.douyin.com/hot/2796616",
+        "platform": "douyin"
+      },
+      {
+        "rank": 10,
+        "title": "星夜铠首支预告公开",
+        "description": "",
+        "sentence_id": "2798573",
+        "hot": 9300873,
+        "event_time": 1796989277,
+        "url": "https://www.douyin.com/hot/2798573",
+        "platform": "douyin"
+      }
+    ],
+    "kuaishou": [
+      {
+        "title": "习近平为全球经济治理把脉开方",
+        "description": "",
+        "author": "",
+        "hot": 0,
+        "photo_id": "3x8aztbkuatu7z6",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/15/BMjAyNjEyMTExNTM3NTRfMTA3MTg4NTYwN18yMTg4Mzc5MDU1NDlfMF8z_B4238b8606f592ac9d1ec0d848a110a44.jpg?tag=1-1797020170-unknown-0-bgi8uymzz3-b1f0289fcbd9474a&type=hot&clientCacheKey=3x8aztbkuatu7z6.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x8aztbkuatu7z6",
+        "platform": "kuaishou",
+        "rank": 1
+      },
+      {
+        "title": "习近平将赴美出席G20峰会",
+        "description": "",
+        "author": "",
+        "hot": 11740000,
+        "photo_id": "3xypcaadcef5pm2",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/15/BMjAyNjEyMTExNTM1NTJfOTE3NzkyMjA2XzIxODgzNzc0NjY5Nl8wXzM=_B2a910c92dff3e282cd7e424b47bbe546.jpg?tag=1-1797020170-unknown-0-rblvksjql6-69e5db840d010279&type=hot&clientCacheKey=3xypcaadcef5pm2.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xypcaadcef5pm2",
+        "platform": "kuaishou",
+        "rank": 2
+      },
+      {
+        "title": "纪念西安事变90周年",
+        "description": "",
+        "author": "",
+        "hot": 11735000,
+        "photo_id": "3xnihectch9p2p4",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/19/BMjAyNjEyMTExOTQxNTZfMjM2OTY5NzI3Nl8yMTg4NjUzNDIyMDVfMF8z_B03b1284c8304ec69c63e4e9b57ceed25.jpg?tag=1-1797020170-unknown-0-o1koftdub2-2ca7a6367937b1d9&type=hot&clientCacheKey=3xnihectch9p2p4.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xnihectch9p2p4",
+        "platform": "kuaishou",
+        "rank": 3
+      },
+      {
+        "title": "全国粮食单产首次突破400公斤",
+        "description": "",
+        "author": "",
+        "hot": 11732000,
+        "photo_id": "3xnc3ar42zmj4ja",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/14/BMjAyNjEyMTExNDI2MjRfMTY0MzUxMzQ0MF8yMTg4MzI1MjQzNzJfMF8z_B069ceb6d996bd5b88fdbb52e6edb0328.jpg?tag=1-1797020170-unknown-0-xe53kqgeaq-3cc5905b76cf98db&type=hot&clientCacheKey=3xnc3ar42zmj4ja.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xnc3ar42zmj4ja",
+        "platform": "kuaishou",
+        "rank": 4
+      },
+      {
+        "title": "郑州暴雪 积雪深度怎么算",
+        "description": "",
+        "author": "",
+        "hot": 11730000,
+        "photo_id": "3xh25h8eumn2zdy",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/15/BMjAyNjEyMTExNTMwMjNfMTI5ODA0NjYxM18yMTg4MzcyODI1OTdfMF8z_B46c4b0ab33743bb5105cb3e217853313.jpg?tag=1-1797020170-unknown-0-bhstspigpw-384a5ee06c76d1a1&clientCacheKey=3xh25h8eumn2zdy.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xh25h8eumn2zdy",
+        "platform": "kuaishou",
+        "rank": 5
+      },
+      {
+        "title": "17岁少女瞒家人打赏主播50万",
+        "description": "",
+        "author": "",
+        "hot": 11519000,
+        "photo_id": "3xnutdj3zkhrn9q",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/13/BMjAyNjEyMTExMzEzMTRfMjIzMDEyNTgxXzIxODgyNzMzNTEzM18wXzM=_B21aa6823ad74a9229a87cfcff34812cd.jpg?tag=1-1797020170-unknown-0-bk3nwhywot-dadb9de52d8ef315&type=hot&clientCacheKey=3xnutdj3zkhrn9q.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xnutdj3zkhrn9q",
+        "platform": "kuaishou",
+        "rank": 6
+      },
+      {
+        "title": "家长投诉泛滥寒了教师心",
+        "description": "",
+        "author": "",
+        "hot": 11300000,
+        "photo_id": "3xrxgvdzmpuckvy",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/15/BMjAyNjEyMTExNTUyNTFfMTQ1ODM2MzY0MF8yMTg4MzkwNzE4MTVfMF8z_B149eaecb67631a9c47926d274c723cf0.jpg?tag=1-1797020170-unknown-0-uqi8mvbjma-ff209510058b4901&clientCacheKey=3xrxgvdzmpuckvy.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xrxgvdzmpuckvy",
+        "platform": "kuaishou",
+        "rank": 7
+      },
+      {
+        "title": "特朗普行政令开除校园暴力学生",
+        "description": "",
+        "author": "",
+        "hot": 11073000,
+        "photo_id": "3x22qzmm6nyq8ww",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/07/BMjAyNjEyMTEwNzI3MTRfMTMxMjExOTkyNV8yMTg4MDQyODcxMTZfMF8z_Bfa32c1d79fd7a5a930a7141ce927c1fe.jpg?tag=1-1797020170-unknown-0-nadwerkzfw-6fb09ded336f9f6b&type=hot&clientCacheKey=3x22qzmm6nyq8ww.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x22qzmm6nyq8ww",
+        "platform": "kuaishou",
+        "rank": 8
+      },
+      {
+        "title": "两名女兵雨中下直升机步调一致",
+        "description": "",
+        "author": "",
+        "hot": 10866000,
+        "photo_id": "3xdg9ffxupnhvmy",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/13/BMjAyNjEyMTExMzM0MTFfMTM4Njk1MzM1OF8yMTg4Mjg3Mjg3OTVfMF8z_Bd114476a4cce0481b393ff23c1e14102.jpg?tag=1-1797020170-unknown-0-molrvk5iqw-9b0ccf897c06e5de&type=hot&clientCacheKey=3xdg9ffxupnhvmy.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xdg9ffxupnhvmy",
+        "platform": "kuaishou",
+        "rank": 9
+      },
+      {
+        "title": "苹果糖可太烧心了",
+        "description": "",
+        "author": "",
+        "hot": 10650000,
+        "photo_id": "3x8npwk2buhzr9w",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/11/12/BMjAyNjEyMTExMjA4MTNfNzkxNTgzMzA0XzIxODgyMTkzOTIwMF8wXzM=_Baa6c24e5f93f8f2048c992f83a1942e6.jpg?tag=1-1797020170-unknown-0-1bmicrxnn0-15456585fb3fd47f&type=hot&clientCacheKey=3x8npwk2buhzr9w.jpg&di=40eca979&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x8npwk2buhzr9w",
+        "platform": "kuaishou",
+        "rank": 10
+      }
+    ]
+  },
+  "_source_flags": {
+    "youtube": "mock"
+  }
+}
