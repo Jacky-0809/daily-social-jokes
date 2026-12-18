@@ -1,0 +1,428 @@
+{
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-18T10:08:58.577940+00:00",
+  "platforms": {
+    "x": [
+      {
+        "rank": 1,
+        "title": "#AskSRK",
+        "description": "",
+        "query": "%23AskSRK",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%23AskSRK",
+        "platform": "x"
+      },
+      {
+        "rank": 2,
+        "title": "メドレー",
+        "description": "",
+        "query": "%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%E3%83%A1%E3%83%89%E3%83%AC%E3%83%BC",
+        "platform": "x"
+      },
+      {
+        "rank": 3,
+        "title": "#金曜日のごほうびにザ・クレープ",
+        "description": "",
+        "query": "%23%E9%87%91%E6%9B%9C%E6%97%A5%E3%81%AE%E3%81%94%E3%81%BB%E3%81%86%E3%81%B3%E3%81%AB%E3%82%B6%E3%83%BB%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%97",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%23%E9%87%91%E6%9B%9C%E6%97%A5%E3%81%AE%E3%81%94%E3%81%BB%E3%81%86%E3%81%B3%E3%81%AB%E3%82%B6%E3%83%BB%E3%82%AF%E3%83%AC%E3%83%BC%E3%83%97",
+        "platform": "x"
+      },
+      {
+        "rank": 4,
+        "title": "ドゥームズデイ",
+        "description": "",
+        "query": "%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%87%E3%82%A4",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%E3%83%89%E3%82%A5%E3%83%BC%E3%83%A0%E3%82%BA%E3%83%87%E3%82%A4",
+        "platform": "x"
+      },
+      {
+        "rank": 5,
+        "title": "シンクロニシティ",
+        "description": "",
+        "query": "%E3%82%B7%E3%83%B3%E3%82%AF%E3%83%AD%E3%83%8B%E3%82%B7%E3%83%86%E3%82%A3",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%E3%82%B7%E3%83%B3%E3%82%AF%E3%83%AD%E3%83%8B%E3%82%B7%E3%83%86%E3%82%A3",
+        "platform": "x"
+      },
+      {
+        "rank": 6,
+        "title": "カウコン",
+        "description": "",
+        "query": "%E3%82%AB%E3%82%A6%E3%82%B3%E3%83%B3",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%E3%82%AB%E3%82%A6%E3%82%B3%E3%83%B3",
+        "platform": "x"
+      },
+      {
+        "rank": 7,
+        "title": "#NHK紅白",
+        "description": "",
+        "query": "%23NHK%E7%B4%85%E7%99%BD",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%23NHK%E7%B4%85%E7%99%BD",
+        "platform": "x"
+      },
+      {
+        "rank": 8,
+        "title": "#紅白歌合戦",
+        "description": "",
+        "query": "%23%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%23%E7%B4%85%E7%99%BD%E6%AD%8C%E5%90%88%E6%88%A6",
+        "platform": "x"
+      },
+      {
+        "rank": 9,
+        "title": "#APEX31YEARSxCHARLOTTE",
+        "description": "",
+        "query": "%23APEX31YEARSxCHARLOTTE",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%23APEX31YEARSxCHARLOTTE",
+        "platform": "x"
+      },
+      {
+        "rank": 10,
+        "title": "モンストクリスマス",
+        "description": "",
+        "query": "%E3%83%A2%E3%83%B3%E3%82%B9%E3%83%88%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9",
+        "timestamp": "2026-12-18T09:20:30.404000+00:00",
+        "url": "https://twitter.com/search?q=%E3%83%A2%E3%83%B3%E3%82%B9%E3%83%88%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9",
+        "platform": "x"
+      }
+    ],
+    "youtube": [
+      {
+        "rank": 1,
+        "title": "YouTube热门视频 1",
+        "description": "这是第 1 个热门视频的描述",
+        "author": "频道 1",
+        "views": "1000000",
+        "likes": "50000",
+        "url": "https://www.youtube.com/watch?v=video1",
+        "thumbnail": "https://i.ytimg.com/vi/video1/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 2,
+        "title": "YouTube热门视频 2",
+        "description": "这是第 2 个热门视频的描述",
+        "author": "频道 2",
+        "views": "900000",
+        "likes": "45000",
+        "url": "https://www.youtube.com/watch?v=video2",
+        "thumbnail": "https://i.ytimg.com/vi/video2/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 3,
+        "title": "YouTube热门视频 3",
+        "description": "这是第 3 个热门视频的描述",
+        "author": "频道 3",
+        "views": "800000",
+        "likes": "40000",
+        "url": "https://www.youtube.com/watch?v=video3",
+        "thumbnail": "https://i.ytimg.com/vi/video3/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 4,
+        "title": "YouTube热门视频 4",
+        "description": "这是第 4 个热门视频的描述",
+        "author": "频道 4",
+        "views": "700000",
+        "likes": "35000",
+        "url": "https://www.youtube.com/watch?v=video4",
+        "thumbnail": "https://i.ytimg.com/vi/video4/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 5,
+        "title": "YouTube热门视频 5",
+        "description": "这是第 5 个热门视频的描述",
+        "author": "频道 5",
+        "views": "600000",
+        "likes": "30000",
+        "url": "https://www.youtube.com/watch?v=video5",
+        "thumbnail": "https://i.ytimg.com/vi/video5/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 6,
+        "title": "YouTube热门视频 6",
+        "description": "这是第 6 个热门视频的描述",
+        "author": "频道 6",
+        "views": "500000",
+        "likes": "25000",
+        "url": "https://www.youtube.com/watch?v=video6",
+        "thumbnail": "https://i.ytimg.com/vi/video6/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 7,
+        "title": "YouTube热门视频 7",
+        "description": "这是第 7 个热门视频的描述",
+        "author": "频道 7",
+        "views": "400000",
+        "likes": "20000",
+        "url": "https://www.youtube.com/watch?v=video7",
+        "thumbnail": "https://i.ytimg.com/vi/video7/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 8,
+        "title": "YouTube热门视频 8",
+        "description": "这是第 8 个热门视频的描述",
+        "author": "频道 8",
+        "views": "300000",
+        "likes": "15000",
+        "url": "https://www.youtube.com/watch?v=video8",
+        "thumbnail": "https://i.ytimg.com/vi/video8/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 9,
+        "title": "YouTube热门视频 9",
+        "description": "这是第 9 个热门视频的描述",
+        "author": "频道 9",
+        "views": "200000",
+        "likes": "10000",
+        "url": "https://www.youtube.com/watch?v=video9",
+        "thumbnail": "https://i.ytimg.com/vi/video9/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 10,
+        "title": "YouTube热门视频 10",
+        "description": "这是第 10 个热门视频的描述",
+        "author": "频道 10",
+        "views": "100000",
+        "likes": "5000",
+        "url": "https://www.youtube.com/watch?v=video10",
+        "thumbnail": "https://i.ytimg.com/vi/video10/hqdefault.jpg",
+        "platform": "youtube"
+      }
+    ],
+    "xiaohongshu": [],
+    "douyin": [
+      {
+        "rank": 1,
+        "title": "吴宜泽4:0张安达",
+        "description": "",
+        "sentence_id": "2814783",
+        "hot": 11435758,
+        "event_time": 1797549230,
+        "url": "https://www.douyin.com/hot/2814783",
+        "platform": "douyin"
+      },
+      {
+        "rank": 2,
+        "title": "三星卷轴屏手机预计明年发布",
+        "description": "",
+        "sentence_id": "2815322",
+        "hot": 11132388,
+        "event_time": 1797560437,
+        "url": "https://www.douyin.com/hot/2815322",
+        "platform": "douyin"
+      },
+      {
+        "rank": 3,
+        "title": "今年粮食总产量1.4447万亿斤",
+        "description": "",
+        "sentence_id": "2816294",
+        "hot": 11103255,
+        "event_time": 1797577675,
+        "url": "https://www.douyin.com/hot/2816294",
+        "platform": "douyin"
+      },
+      {
+        "rank": 4,
+        "title": "苹果收紧Apple账户限制",
+        "description": "",
+        "sentence_id": "2814901",
+        "hot": 10962521,
+        "event_time": 1797552004,
+        "url": "https://www.douyin.com/hot/2814901",
+        "platform": "douyin"
+      },
+      {
+        "rank": 5,
+        "title": "詹姆斯再现双手滑翔暴扣",
+        "description": "",
+        "sentence_id": "2815360",
+        "hot": 10396660,
+        "event_time": 1797560861,
+        "url": "https://www.douyin.com/hot/2815360",
+        "platform": "douyin"
+      },
+      {
+        "rank": 6,
+        "title": "明天考研",
+        "description": "",
+        "sentence_id": "2815264",
+        "hot": 10392920,
+        "event_time": 1797559890,
+        "url": "https://www.douyin.com/hot/2815264",
+        "platform": "douyin"
+      },
+      {
+        "rank": 7,
+        "title": "恩德里克公开表态希望离开皇马",
+        "description": "",
+        "sentence_id": "2815090",
+        "hot": 9036129,
+        "event_time": 1797556450,
+        "url": "https://www.douyin.com/hot/2815090",
+        "platform": "douyin"
+      },
+      {
+        "rank": 8,
+        "title": "湄洲妈祖巡安泰国活动启幕",
+        "description": "",
+        "sentence_id": "2815574",
+        "hot": 8904038,
+        "event_time": 1797563847,
+        "url": "https://www.douyin.com/hot/2815574",
+        "platform": "douyin"
+      },
+      {
+        "rank": 9,
+        "title": "NBA中国赛2027落地澳门",
+        "description": "",
+        "sentence_id": "2815049",
+        "hot": 8694120,
+        "event_time": 1797556002,
+        "url": "https://www.douyin.com/hot/2815049",
+        "platform": "douyin"
+      },
+      {
+        "rank": 10,
+        "title": "大主宰3神二代小队集结",
+        "description": "",
+        "sentence_id": "2815721",
+        "hot": 8635153,
+        "event_time": 1797566992,
+        "url": "https://www.douyin.com/hot/2815721",
+        "platform": "douyin"
+      }
+    ],
+    "kuaishou": [
+      {
+        "title": "80秒回顾习近平美国之行重要时刻",
+        "description": "",
+        "author": "",
+        "hot": 0,
+        "photo_id": "3x38mdusnu3y346",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/18/07/BMjAyNjEyMTgwNzUxMTZfMTMxMjExOTkyNV8yMTk1NTM5ODczNDRfMF8z_B1f5f94bc80798f142f37b4fa4b669797.jpg?tag=1-1797588537-unknown-0-mlbepbxwrc-23d04dcd3de21941&type=hot&clientCacheKey=3x38mdusnu3y346.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x38mdusnu3y346",
+        "platform": "kuaishou",
+        "rank": 1
+      },
+      {
+        "title": "日本通过新版安保三文件",
+        "description": "",
+        "author": "",
+        "hot": 11592000,
+        "photo_id": "3xh49na9i6wkw5w",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/18/15/BMjAyNjEyMTgxNTQ2NThfODI3NzM2NjEwXzIxOTU5MDk5NTAyMl8wXzM=_B4f0a2f3bb82a2f8d94763a7fa2637339.jpg?tag=1-1797588537-unknown-0-t7njgvklpn-4a4eac0f32a1d930&type=hot&clientCacheKey=3xh49na9i6wkw5w.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xh49na9i6wkw5w",
+        "platform": "kuaishou",
+        "rank": 2
+      },
+      {
+        "title": "苹果收紧Apple账户限制",
+        "description": "",
+        "author": "",
+        "hot": 11587000,
+        "photo_id": "3xqcfnw6urzu2xg",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/18/07/BMjAyNjEyMTgwNzQ0NTVfMTQ0MzkxNTg2NV8yMTk1NTM2NzcxNzdfMF8z_Beab49ebd123b7c2a591e7a9655c4b6f7.jpg?tag=1-1797588537-unknown-0-bqiwxv0g8s-f6fbcaa2337cf7c8&clientCacheKey=3xqcfnw6urzu2xg.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xqcfnw6urzu2xg",
+        "platform": "kuaishou",
+        "rank": 3
+      },
+      {
+        "title": "各地电力供应平稳有序",
+        "description": "",
+        "author": "",
+        "hot": 11585000,
+        "photo_id": "3xfccfshe7j9djq",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/18/10/BMjAyNjEyMTgxMDEwMTNfMjEzMzA5NDc1OV8yMTk1NjIyODI4ODlfMF8z_Bdda17d100997b85cf5cc114652a0c718.jpg?tag=1-1797588537-unknown-0-18elf8py7q-61ef4fe0e7cf33df&clientCacheKey=3xfccfshe7j9djq.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xfccfshe7j9djq",
+        "platform": "kuaishou",
+        "rank": 4
+      },
+      {
+        "title": "蒸汽机竟被邻居当热水器",
+        "description": "",
+        "author": "",
+        "hot": 11582000,
+        "photo_id": "3xan8jkvs4bnivu",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/18/00/BMjAyNjEyMTgwMDM4NTRfNDA2ODM5MDQ5NV8yMTk1MzI5OTczNzVfMF8z_Bc778d9ca713460532a03a99d37713f37.jpg?tag=1-1797588537-unknown-0-2zuvys2ijd-54c3044eba253703&type=hot&clientCacheKey=3xan8jkvs4bnivu.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xan8jkvs4bnivu",
+        "platform": "kuaishou",
+        "rank": 5
+      },
+      {
+        "title": "东莞女子隆胸被注入去颈纹嗨体",
+        "description": "",
+        "author": "",
+        "hot": 11161000,
+        "photo_id": "3xknb4w3icvun3g",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/18/11/BMjAyNjEyMTgxMTA2NTFfMTUzNzU0ODc1OV8yMTk1NjY5ODM1NDNfMF8z_B21ee653133f0bee88c0ce09aef1bef32.jpg?tag=1-1797588537-unknown-0-2kigvoxjxj-f4a849dbb44b5f56&type=hot&clientCacheKey=3xknb4w3icvun3g.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xknb4w3icvun3g",
+        "platform": "kuaishou",
+        "rank": 6
+      },
+      {
+        "title": "我的年度摄影总结",
+        "description": "",
+        "author": "",
+        "hot": 11054000,
+        "photo_id": "3xkqmray6a9rhj9",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/11/30/08/BMjAyNjExMzAwODI5NDBfNTE3NTc2NDM4OF8yMTc1OTU0MTk4ODhfMV8z_Be77e1eaa4541e7d10aeba5b51407aaf7.jpg?tag=1-1797588537-unknown-0-vbjxnu0oaq-fa6a7f45591c4442&type=hot&clientCacheKey=3xkqmray6a9rhj9.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xkqmray6a9rhj9",
+        "platform": "kuaishou",
+        "rank": 7
+      },
+      {
+        "title": "日本玩火必自焚",
+        "description": "",
+        "author": "",
+        "hot": 10947000,
+        "photo_id": "3x32yxedbbmck6u",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/18/16/BMjAyNjEyMTgxNjMxMDNfMTQwODI3ODk2OV8yMTk1OTUwOTE5NTNfMF8z_B13b7c5d2a88a3fdd399c5272310636d8.jpg?tag=1-1797588537-unknown-0-r0mjbeismy-888ded784e65d1a3&type=hot&clientCacheKey=3x32yxedbbmck6u.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3x32yxedbbmck6u",
+        "platform": "kuaishou",
+        "rank": 8
+      },
+      {
+        "title": "黑河现2米长百斤大鱼",
+        "description": "",
+        "author": "",
+        "hot": 10844000,
+        "photo_id": "3xzjzwvtj85c6g4",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/17/13/BMjAyNjEyMTcxMzI2MjZfMTQyMzg4MjM2MF8yMTk0NjY0Nzg3MDJfMF8z_B30f97f226f49fa227be44aeb7da122c6.jpg?tag=1-1797588537-unknown-0-qbat9kqrvn-c76003c16c8c5df2&type=hot&clientCacheKey=3xzjzwvtj85c6g4.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xzjzwvtj85c6g4",
+        "platform": "kuaishou",
+        "rank": 9
+      },
+      {
+        "title": "高位截瘫消防员朱铭骏去世",
+        "description": "",
+        "author": "",
+        "hot": 10741000,
+        "photo_id": "3xkbzr99w665q2u",
+        "cover": "http://ws2.a.kwimgs.com/upic/2026/12/18/15/BMjAyNjEyMTgxNTMyMzVfMjExNzM1MzI3OF8yMTk1ODk1NzMxOTRfMF8z_B8681037719d98813e913edb424958ccc.jpg?tag=1-1797588537-unknown-0-2sdino4aes-297a05ed38fc3642&type=hot&clientCacheKey=3xkbzr99w665q2u.jpg&di=acd621ed&bp=10004&kwai-not-alloc=38&ss=vps",
+        "url": "https://www.kuaishou.com/short-video/3xkbzr99w665q2u",
+        "platform": "kuaishou",
+        "rank": 10
+      }
+    ]
+  },
+  "_source_flags": {
+    "youtube": "mock"
+  }
+}
