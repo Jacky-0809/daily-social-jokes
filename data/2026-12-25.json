@@ -1,0 +1,317 @@
+{
+  "date": "2026-12-25",
+  "fetched_at": "2026-12-25T11:13:53.722169+00:00",
+  "platforms": {
+    "x": [
+      {
+        "rank": 1,
+        "title": "タモリさん",
+        "description": "",
+        "query": "%E3%82%BF%E3%83%A2%E3%83%AA%E3%81%95%E3%82%93",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=%E3%82%BF%E3%83%A2%E3%83%AA%E3%81%95%E3%82%93",
+        "platform": "x"
+      },
+      {
+        "rank": 2,
+        "title": "Merry Christmas",
+        "description": "",
+        "query": "Merry%20Christmas",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=Merry%20Christmas",
+        "platform": "x"
+      },
+      {
+        "rank": 3,
+        "title": "仕事納め",
+        "description": "",
+        "query": "%E4%BB%95%E4%BA%8B%E7%B4%8D%E3%82%81",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=%E4%BB%95%E4%BA%8B%E7%B4%8D%E3%82%81",
+        "platform": "x"
+      },
+      {
+        "rank": 4,
+        "title": "#ミュージックステーション",
+        "description": "",
+        "query": "%23%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=%23%E3%83%9F%E3%83%A5%E3%83%BC%E3%82%B8%E3%83%83%E3%82%AF%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3",
+        "platform": "x"
+      },
+      {
+        "rank": 5,
+        "title": "Buon Natale",
+        "description": "",
+        "query": "Buon%20Natale",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=Buon%20Natale",
+        "platform": "x"
+      },
+      {
+        "rank": 6,
+        "title": "いきものがかり",
+        "description": "",
+        "query": "%E3%81%84%E3%81%8D%E3%82%82%E3%81%AE%E3%81%8C%E3%81%8B%E3%82%8A",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=%E3%81%84%E3%81%8D%E3%82%82%E3%81%AE%E3%81%8C%E3%81%8B%E3%82%8A",
+        "platform": "x"
+      },
+      {
+        "rank": 7,
+        "title": "明菜ちゃん",
+        "description": "",
+        "query": "%E6%98%8E%E8%8F%9C%E3%81%A1%E3%82%83%E3%82%93",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=%E6%98%8E%E8%8F%9C%E3%81%A1%E3%82%83%E3%82%93",
+        "platform": "x"
+      },
+      {
+        "rank": 8,
+        "title": "#Turn_up_JO1",
+        "description": "",
+        "query": "%23Turn_up_JO1",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=%23Turn_up_JO1",
+        "platform": "x"
+      },
+      {
+        "rank": 9,
+        "title": "#SFxJimmySeaAvocean",
+        "description": "",
+        "query": "%23SFxJimmySeaAvocean",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=%23SFxJimmySeaAvocean",
+        "platform": "x"
+      },
+      {
+        "rank": 10,
+        "title": "#KPとキラキラのクリスマス",
+        "description": "",
+        "query": "%23KP%E3%81%A8%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9",
+        "timestamp": "2026-12-25T10:46:16.219000+00:00",
+        "url": "https://twitter.com/search?q=%23KP%E3%81%A8%E3%82%AD%E3%83%A9%E3%82%AD%E3%83%A9%E3%81%AE%E3%82%AF%E3%83%AA%E3%82%B9%E3%83%9E%E3%82%B9",
+        "platform": "x"
+      }
+    ],
+    "youtube": [
+      {
+        "rank": 1,
+        "title": "YouTube热门视频 1",
+        "description": "这是第 1 个热门视频的描述",
+        "author": "频道 1",
+        "views": "1000000",
+        "likes": "50000",
+        "url": "https://www.youtube.com/watch?v=video1",
+        "thumbnail": "https://i.ytimg.com/vi/video1/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 2,
+        "title": "YouTube热门视频 2",
+        "description": "这是第 2 个热门视频的描述",
+        "author": "频道 2",
+        "views": "900000",
+        "likes": "45000",
+        "url": "https://www.youtube.com/watch?v=video2",
+        "thumbnail": "https://i.ytimg.com/vi/video2/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 3,
+        "title": "YouTube热门视频 3",
+        "description": "这是第 3 个热门视频的描述",
+        "author": "频道 3",
+        "views": "800000",
+        "likes": "40000",
+        "url": "https://www.youtube.com/watch?v=video3",
+        "thumbnail": "https://i.ytimg.com/vi/video3/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 4,
+        "title": "YouTube热门视频 4",
+        "description": "这是第 4 个热门视频的描述",
+        "author": "频道 4",
+        "views": "700000",
+        "likes": "35000",
+        "url": "https://www.youtube.com/watch?v=video4",
+        "thumbnail": "https://i.ytimg.com/vi/video4/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 5,
+        "title": "YouTube热门视频 5",
+        "description": "这是第 5 个热门视频的描述",
+        "author": "频道 5",
+        "views": "600000",
+        "likes": "30000",
+        "url": "https://www.youtube.com/watch?v=video5",
+        "thumbnail": "https://i.ytimg.com/vi/video5/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 6,
+        "title": "YouTube热门视频 6",
+        "description": "这是第 6 个热门视频的描述",
+        "author": "频道 6",
+        "views": "500000",
+        "likes": "25000",
+        "url": "https://www.youtube.com/watch?v=video6",
+        "thumbnail": "https://i.ytimg.com/vi/video6/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 7,
+        "title": "YouTube热门视频 7",
+        "description": "这是第 7 个热门视频的描述",
+        "author": "频道 7",
+        "views": "400000",
+        "likes": "20000",
+        "url": "https://www.youtube.com/watch?v=video7",
+        "thumbnail": "https://i.ytimg.com/vi/video7/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 8,
+        "title": "YouTube热门视频 8",
+        "description": "这是第 8 个热门视频的描述",
+        "author": "频道 8",
+        "views": "300000",
+        "likes": "15000",
+        "url": "https://www.youtube.com/watch?v=video8",
+        "thumbnail": "https://i.ytimg.com/vi/video8/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 9,
+        "title": "YouTube热门视频 9",
+        "description": "这是第 9 个热门视频的描述",
+        "author": "频道 9",
+        "views": "200000",
+        "likes": "10000",
+        "url": "https://www.youtube.com/watch?v=video9",
+        "thumbnail": "https://i.ytimg.com/vi/video9/hqdefault.jpg",
+        "platform": "youtube"
+      },
+      {
+        "rank": 10,
+        "title": "YouTube热门视频 10",
+        "description": "这是第 10 个热门视频的描述",
+        "author": "频道 10",
+        "views": "100000",
+        "likes": "5000",
+        "url": "https://www.youtube.com/watch?v=video10",
+        "thumbnail": "https://i.ytimg.com/vi/video10/hqdefault.jpg",
+        "platform": "youtube"
+      }
+    ],
+    "xiaohongshu": [],
+    "douyin": [
+      {
+        "rank": 1,
+        "title": "鸣潮二创已经卷到做电影了",
+        "description": "",
+        "sentence_id": "2832598",
+        "hot": 11553741,
+        "event_time": 1798120174,
+        "url": "https://www.douyin.com/hot/2832598",
+        "platform": "douyin"
+      },
+      {
+        "rank": 2,
+        "title": "蒙古国11省遭遇白灾极端天气",
+        "description": "",
+        "sentence_id": "2832981",
+        "hot": 11409306,
+        "event_time": 1798159901,
+        "url": "https://www.douyin.com/hot/2832981",
+        "platform": "douyin"
+      },
+      {
+        "rank": 3,
+        "title": "平陆运河通航百日亮眼成绩单",
+        "description": "",
+        "sentence_id": "2833999",
+        "hot": 11074599,
+        "event_time": 1798183097,
+        "url": "https://www.douyin.com/hot/2833999",
+        "platform": "douyin"
+      },
+      {
+        "rank": 4,
+        "title": "查看你的抖音2026年度回忆",
+        "description": "",
+        "sentence_id": "2833512",
+        "hot": 10939873,
+        "event_time": 1798171543,
+        "url": "https://www.douyin.com/hot/2833512",
+        "platform": "douyin"
+      },
+      {
+        "rank": 5,
+        "title": "新闻联播",
+        "description": "",
+        "sentence_id": "2834756",
+        "hot": 10377462,
+        "event_time": 1798196324,
+        "url": "https://www.douyin.com/hot/2834756",
+        "platform": "douyin"
+      },
+      {
+        "rank": 6,
+        "title": "北民大学生讲述高速救火经过",
+        "description": "",
+        "sentence_id": "2833608",
+        "hot": 10343987,
+        "event_time": 1798173700,
+        "url": "https://www.douyin.com/hot/2833608",
+        "platform": "douyin"
+      },
+      {
+        "rank": 7,
+        "title": "临时停火前夕俄乌多线激战",
+        "description": "",
+        "sentence_id": "2833152",
+        "hot": 9243042,
+        "event_time": 1798164227,
+        "url": "https://www.douyin.com/hot/2833152",
+        "platform": "douyin"
+      },
+      {
+        "rank": 8,
+        "title": "大圣遗音这个琴名藏着怎样的深意",
+        "description": "",
+        "sentence_id": "2834577",
+        "hot": 9159446,
+        "event_time": 1798193540,
+        "url": "https://www.douyin.com/hot/2834577",
+        "platform": "douyin"
+      },
+      {
+        "rank": 9,
+        "title": "希拉里：特朗普将对古巴采取行动",
+        "description": "",
+        "sentence_id": "2833212",
+        "hot": 8949471,
+        "event_time": 1798165089,
+        "url": "https://www.douyin.com/hot/2833212",
+        "platform": "douyin"
+      },
+      {
+        "rank": 10,
+        "title": "用一篇长文回顾我的2026",
+        "description": "",
+        "sentence_id": "2833857",
+        "hot": 8899672,
+        "event_time": 1798179783,
+        "url": "https://www.douyin.com/hot/2833857",
+        "platform": "douyin"
+      }
+    ],
+    "kuaishou": []
+  },
+  "_source_flags": {
+    "youtube": "mock"
+  }
+}
